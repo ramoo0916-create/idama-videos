@@ -1,5 +1,5 @@
 {
- "next_day": 9,
+ "next_day": 10,
  "platforms": [
   "x",
   "youtube",
@@ -75,49 +75,37 @@
    "day": 7,
    "title": "ملصق الباركود للمعدات",
    "date": "2026-11-25",
-   "links": {},
+   "links": {
+    "x": "https://x.com/idamaapp/status/2125960756986605819",
+    "youtube": "https://youtube.com/shorts/Qk445XmiiJ4",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7712489484276731137"
+   },
    "instagram_story_media_id": null,
-   "note": "إنستقرام لم يُنشر: حساب idamaapp غير مربوط في Windsor (sign_in_again). أُضيف إلى pending لإعادة المحاولة."
+   "note": "إنستقرام لم يُنشر: حساب idamaapp غير مربوط في Windsor (sign_in_again). أُضيف إلى pending لإعادة المحاولة. | روابط إكس ويوتيوب وتيك توك أُضيفت 11 ديسمبر بعد التحقق من الحسابات"
   },
   {
    "day": 8,
    "title": "رئيسية المالك",
    "date": "2026-11-26",
-   "links": {}
+   "links": {
+    "x": "https://x.com/idamaapp/status/2126110921236038055",
+    "youtube": "https://youtube.com/shorts/4L0LH5eBWdA",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7712641554543840564"
+   },
+   "note": "روابط إكس ويوتيوب وتيك توك أُضيفت 11 ديسمبر بعد التحقق من الحسابات"
+  },
+  {
+   "day": 9,
+   "title": "تسجيل المصروفات",
+   "date": "2026-12-11",
+   "links": {
+    "x": "https://x.com/idamaapp/status/2131419778413928654",
+    "youtube": "https://youtube.com/shorts/al1Vv_UvxQI",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7718078762163703092"
+   }
   }
  ],
- "pending": [
-  {
-   "day": 7,
-   "platform": "x",
-   "tries": 0
-  },
-  {
-   "day": 7,
-   "platform": "youtube",
-   "tries": 0
-  },
-  {
-   "day": 7,
-   "platform": "tiktok",
-   "tries": 0
-  },
-  {
-   "day": 8,
-   "platform": "x",
-   "tries": 0
-  },
-  {
-   "day": 8,
-   "platform": "youtube",
-   "tries": 0
-  },
-  {
-   "day": 8,
-   "platform": "tiktok",
-   "tries": 0
-  }
- ],
+ "pending": [],
  "blocked": [],
  "pages_base": "https://ramoo0916-create.github.io/idama-videos/v/",
  "hold": [],
