@@ -1,5 +1,5 @@
 {
- "next_day": 10,
+ "next_day": 11,
  "platforms": [
   "x",
   "youtube",
@@ -102,6 +102,16 @@
     "x": "https://x.com/idamaapp/status/2131419778413928654",
     "youtube": "https://youtube.com/shorts/al1Vv_UvxQI",
     "tiktok": "https://www.tiktok.com/@idamaapp/video/7718078762163703092"
+   }
+  },
+  {
+   "day": 10,
+   "title": "العائلة والمستأجرون",
+   "date": "2026-12-12",
+   "links": {
+    "x": "https://x.com/idamaapp/status/2131782328280367241",
+    "youtube": "https://youtube.com/shorts/ZsMamMU_4ms",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7718448494855359796"
    }
   }
  ],
