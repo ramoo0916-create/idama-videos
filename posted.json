@@ -1,5 +1,5 @@
 {
- "next_day": 11,
+ "next_day": 12,
  "platforms": [
   "x",
   "youtube",
@@ -112,6 +112,16 @@
     "x": "https://x.com/idamaapp/status/2131782328280367241",
     "youtube": "https://youtube.com/shorts/ZsMamMU_4ms",
     "tiktok": "https://www.tiktok.com/@idamaapp/video/7718448494855359796"
+   }
+  },
+  {
+   "day": 11,
+   "title": "أثر التأخر على الجمعية",
+   "date": "2026-12-14",
+   "links": {
+    "x": "https://x.com/idamaapp/status/2132506881939685826",
+    "youtube": "https://youtube.com/shorts/EeOpaKYfEEk",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7719190440657964289"
    }
   }
  ],
