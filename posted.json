@@ -1,5 +1,5 @@
 {
- "next_day": 13,
+ "next_day": 14,
  "platforms": [
   "x",
   "youtube",
@@ -132,6 +132,16 @@
     "x": "https://x.com/idamaapp/status/2132887280222412981",
     "youtube": "https://youtube.com/shorts/_f8Nk7HZuno",
     "tiktok": "https://www.tiktok.com/@idamaapp/video/7719579966110698804"
+   }
+  },
+  {
+   "day": 13,
+   "title": "إعلانات العمارة",
+   "date": "2026-12-17",
+   "links": {
+    "x": "https://x.com/idamaapp/status/2133644545283768530",
+    "youtube": "https://youtube.com/shorts/L6YnuY0xhw4",
+    "tiktok": "https://www.tiktok.com/@idamaapp/video/7720355341669616948"
    }
   }
  ],
